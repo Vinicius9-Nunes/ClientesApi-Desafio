@@ -1,0 +1,53 @@
+Leia atentamente o arquivo de desafio técnico presente neste repositório.
+
+Implemente a solução completa seguindo exatamente as regras abaixo.
+
+Tecnologia:
+Utilize .NET 10
+Linguagem C#
+API REST
+Arquitetura simples, sem overengineering
+
+Persistência:
+Utilize SQLite com Entity Framework Core
+Explique no README o motivo da escolha
+
+Validações:
+Utilize FluentValidation
+Nome obrigatório
+Email obrigatório e em formato válido
+Não permitir email duplicado
+Retorne erros claros e padronizados
+
+Funcionalidades obrigatórias:
+POST /clientes
+GET /clientes
+
+Middlewares:
+Crie um middleware de autenticação simples (token fixo ou header estático apenas para demonstração)
+Crie um middleware global de tratamento de exceções
+Não utilize try catch espalhado nos controllers
+
+Boas práticas:
+Clean Code
+SOLID
+Orientação a objetos
+Separação clara de responsabilidades sem exageros
+
+Código:
+Não utilize emojis
+Evite comentários desnecessários
+Código profissional, legível e direto
+
+README:
+Explique como rodar o projeto
+Liste as tecnologias utilizadas
+Explique as decisões técnicas
+Descreva a estrutura do projeto
+
+Regras finais:
+Não implemente funcionalidades extras
+Não complique o projeto
+Priorize clareza, simplicidade e boas práticas
+
+Implemente tudo diretamente neste repositório.
